@@ -1,0 +1,8 @@
+subset 64
+8 64 hit64 0.625 hit256 0.625 same-max 1.000 map-corr 0.999 complete64 0.272 complete256 0.003
+16 64 hit64 0.562 hit256 0.625 same-max 0.938 map-corr 0.999 complete64 0.340 complete256 0.008
+24 64 hit64 0.542 hit256 0.583 same-max 0.958 map-corr 0.999 complete64 0.310 complete256 0.010
+32 64 hit64 0.594 hit256 0.625 same-max 0.969 map-corr 0.999 complete64 0.271 complete256 0.012
+40 64 hit64 0.575 hit256 0.625 same-max 0.950 map-corr 0.999 complete64 0.242 complete256 0.008
+48 64 hit64 0.604 hit256 0.646 same-max 0.958 map-corr 0.999 complete64 0.193 complete256 0.005
+56 64 hit64 0.607 hit256 0.643 same-max 0.964 map-corr 0.999 complete64 0.262 complete256 0.008
