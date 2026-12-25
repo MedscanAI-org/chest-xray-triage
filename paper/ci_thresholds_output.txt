@@ -1,0 +1,36 @@
+vindr    Atelectasis         n= 2999 pos=   86 AUC 0.941 (0.924-0.956) | val-eq thr 0.097: sens 0.512 (0.408-0.614) spec 0.962 (0.954-0.968) | val-s90: sens 0.512 spec 0.962 valpos 8
+vindr    Cardiomegaly        n= 2999 pos=  309 AUC 0.927 (0.912-0.941) | val-eq thr 0.107: sens 0.667 (0.612-0.717) spec 0.948 (0.939-0.955) | val-s90: sens 0.579 spec 0.972 valpos 163
+vindr    Consolidation       n= 2999 pos=   96 AUC 0.938 (0.910-0.960) | val-eq thr 0.103: sens 0.719 (0.622-0.799) spec 0.942 (0.933-0.950) | val-s90: sens 0.479 spec 0.982 valpos 10
+vindr    Effusion            n= 2999 pos=  111 AUC 0.967 (0.946-0.983) | val-eq thr 0.049: sens 0.910 (0.842-0.950) spec 0.918 (0.907-0.927) | val-s90: sens 0.721 spec 0.983 valpos 70
+vindr    Fibrosis            n= 2999 pos=  217 AUC 0.890 (0.860-0.916) | val-eq thr 0.059: sens 0.687 (0.622-0.745) spec 0.910 (0.899-0.920) | val-s90: sens 0.627 spec 0.946 valpos 92
+vindr    Infiltration        n= 2999 pos=   58 AUC 0.904 (0.857-0.943) | val-eq thr 0.081: sens 0.741 (0.616-0.837) spec 0.915 (0.904-0.924) | val-s90: sens 0.500 spec 0.961 valpos 33
+vindr    Pleural_Thickening  n= 2999 pos=  169 AUC 0.908 (0.884-0.930) | val-eq thr 0.149: sens 0.686 (0.613-0.752) spec 0.917 (0.907-0.927) | val-s90: sens 0.645 spec 0.938 valpos 78
+vindr    Pneumothorax        n= 2999 pos=   18 AUC 0.945 (0.852-0.999)
+vindr    Nodule_or_Mass      n= 2999 pos=  176 AUC 0.833 (0.794-0.871) | val-eq thr 0.073: sens 0.636 (0.563-0.704) spec 0.917 (0.906-0.926) | val-s90: sens 0.568 spec 0.936 valpos 32
+vindr    Abnormal            n= 2999 pos=  949 AUC 0.912 (0.899-0.924) | val-eq thr 0.282: sens 0.694 (0.664-0.723) spec 0.959 (0.950-0.967) | val-s90: sens 0.557 spec 0.981 valpos 397
+tb       Tuberculosis        n=  120 pos=   59 AUC 0.985 (0.965-0.998) | val-eq thr 0.383: sens 0.949 (0.861-0.983) spec 0.984 (0.913-0.997) | val-s90: sens 0.898 spec 0.984 valpos 59
+tb       Abnormal            n=  120 pos=   59 AUC 0.988 (0.972-0.999) | val-eq thr 0.636: sens 0.949 (0.861-0.983) spec 0.984 (0.913-0.997) | val-s90: sens 0.949 spec 0.984 valpos 59
+chexpert Atelectasis         n=  202 pos=   75 AUC 0.826 (0.770-0.879) | val-eq thr 0.380: sens 0.707 (0.596-0.798) spec 0.740 (0.658-0.809) | val-s90: sens 0.907 spec 0.575 valpos 1534
+chexpert Cardiomegaly        n=  202 pos=   66 AUC 0.804 (0.734-0.870) | val-eq thr 0.305: sens 0.500 (0.383-0.617) spec 0.949 (0.898-0.975) | val-s90: sens 0.652 spec 0.809 valpos 1040
+chexpert Consolidation       n=  202 pos=   32 AUC 0.915 (0.871-0.949) | val-eq thr 0.291: sens 0.812 (0.647-0.911) spec 0.859 (0.799-0.903) | val-s90: sens 1.000 spec 0.653 valpos 667
+chexpert Edema               n=  202 pos=   42 AUC 0.933 (0.892-0.967) | val-eq thr 0.417: sens 0.857 (0.722-0.933) spec 0.863 (0.801-0.907) | val-s90: sens 0.929 spec 0.769 valpos 2438
+chexpert Effusion            n=  202 pos=   64 AUC 0.928 (0.893-0.958) | val-eq thr 0.495: sens 0.688 (0.566-0.788) spec 0.913 (0.854-0.950) | val-s90: sens 0.812 spec 0.855 valpos 4080
+nih      Atelectasis         n=25592 pos= 3279 AUC 0.810 (0.803-0.817) | val-eq thr 0.325: sens 0.773 (0.758-0.787) spec 0.688 (0.682-0.694) | val-s90: sens 0.941 spec 0.416 valpos 875
+nih      Cardiomegaly        n=25592 pos= 1069 AUC 0.917 (0.909-0.925) | val-eq thr 0.176: sens 0.875 (0.853-0.893) spec 0.806 (0.801-0.811) | val-s90: sens 0.904 spec 0.768 valpos 158
+nih      Consolidation       n=25592 pos= 1815 AUC 0.777 (0.768-0.788) | val-eq thr 0.216: sens 0.908 (0.894-0.920) spec 0.475 (0.468-0.481) | val-s90: sens 0.979 spec 0.212 valpos 268
+nih      Edema               n=25592 pos=  925 AUC 0.868 (0.857-0.877) | val-eq thr 0.196: sens 0.889 (0.867-0.907) spec 0.683 (0.677-0.689) | val-s90: sens 0.914 spec 0.650 valpos 125
+nih      Effusion            n=25592 pos= 4657 AUC 0.851 (0.844-0.856) | val-eq thr 0.303: sens 0.881 (0.871-0.890) spec 0.637 (0.630-0.643) | val-s90: sens 0.941 spec 0.491 valpos 807
+nih      Emphysema           n=25592 pos= 1092 AUC 0.952 (0.946-0.957) | val-eq thr 0.165: sens 0.940 (0.924-0.952) spec 0.802 (0.797-0.807) | val-s90: sens 0.955 spec 0.751 valpos 106
+nih      Fibrosis            n=25592 pos=  435 AUC 0.845 (0.826-0.863) | val-eq thr 0.160: sens 0.736 (0.692-0.775) spec 0.784 (0.779-0.789) | val-s90: sens 0.869 spec 0.618 valpos 139
+nih      Infiltration        n=25592 pos= 6111 AUC 0.720 (0.713-0.727) | val-eq thr 0.356: sens 0.831 (0.821-0.840) spec 0.449 (0.442-0.456) | val-s90: sens 0.956 spec 0.180 valpos 1302
+nih      Mass                n=25592 pos= 1748 AUC 0.857 (0.847-0.866) | val-eq thr 0.221: sens 0.848 (0.830-0.864) spec 0.653 (0.647-0.659) | val-s90: sens 0.949 spec 0.418 valpos 388
+nih      Nodule              n=25592 pos= 1622 AUC 0.816 (0.806-0.827) | val-eq thr 0.225: sens 0.846 (0.828-0.863) spec 0.592 (0.586-0.598) | val-s90: sens 0.964 spec 0.253 valpos 461
+nih      Pleural_Thickening  n=25592 pos= 1143 AUC 0.821 (0.810-0.833) | val-eq thr 0.195: sens 0.843 (0.821-0.863) spec 0.615 (0.609-0.621) | val-s90: sens 0.931 spec 0.433 valpos 245
+nih      Pneumonia           n=25592 pos=  555 AUC 0.765 (0.747-0.786) | val-eq thr 0.148: sens 0.820 (0.786-0.850) spec 0.555 (0.549-0.561) | val-s90: sens 0.975 spec 0.170 valpos 94
+nih      Pneumothorax        n=25592 pos= 2665 AUC 0.925 (0.920-0.929) | val-eq thr 0.194: sens 0.949 (0.940-0.956) spec 0.721 (0.715-0.727) | val-s90: sens 0.968 spec 0.655 valpos 243
+nih      Hernia              n=25592 pos=   86 AUC 0.961 (0.933-0.982) | val-eq thr 0.072: sens 0.872 (0.785-0.927) spec 0.934 (0.931-0.937) | val-s90: sens 0.953 spec 0.761 valpos 19
+nih      Nodule_or_Mass      n=25592 pos= 3051 AUC 0.829 (0.820-0.837) | val-eq thr 0.265: sens 0.858 (0.845-0.870) spec 0.581 (0.574-0.587) | val-s90: sens 0.970 spec 0.255 valpos 793
+nih      Abnormal            n=25592 pos=15732 AUC 0.754 (0.748-0.760) | val-eq thr 0.469: sens 0.924 (0.920-0.928) spec 0.426 (0.416-0.436) | val-s90: sens 0.978 spec 0.175 valpos 3520
+Abnormal teacher-student AUC diff vindr 0.05 [0.041 0.061] student auc 0.862
+Abnormal teacher-student AUC diff tb 0.005 [-0.008  0.021] student auc 0.983
+Abnormal teacher-student AUC diff nih 0.006 [0.003 0.009] student auc 0.748

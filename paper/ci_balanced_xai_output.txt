@@ -1,0 +1,26 @@
+exp015 vindr Abnormal EER-point 0.836 (0.820-0.853)  spec@sens90 0.719 (0.660-0.761)
+exp015 tb Abnormal EER-point 0.966 (0.892-0.992)  spec@sens90 0.984 (0.877-1.000)
+exp015 tb Tuberculosis EER-point 0.966 (0.884-0.992)  spec@sens90 0.984 (0.781-1.000)
+exp016 vindr Abnormal EER-point 0.767 (0.749-0.788)  spec@sens90 0.508 (0.475-0.542)
+exp016 tb Abnormal EER-point 0.950 (0.900-0.992)  spec@sens90 0.967 (0.905-1.000)
+exp016 tb Tuberculosis EER-point 0.967 (0.907-0.993)  spec@sens90 0.967 (0.914-1.000)
+{'attention': 984, 'contrib': 984, 'gradcam': 984, 'hirescam': 984, 'intgrad': 984, 'random': 984} 880 images
+attention hit 0.541 (0.509-0.572) energy 0.175 iou 0.162 drop 0.091
+contrib hit 0.584 (0.553-0.615) energy 0.422 iou 0.196 drop 0.094
+gradcam hit 0.419 (0.388-0.450) energy 0.226 iou 0.168 drop 0.087
+hirescam hit 0.590 (0.559-0.621) energy 0.427 iou 0.178 drop 0.086
+intgrad hit 0.538 (0.506-0.569) energy 0.258 iou 0.285 drop 0.094
+random hit 0.091 (0.075-0.111) energy 0.085 iou 0.047 drop 0.021
+contrib - gradcam diff 0.166 (0.135 to 0.197) discordant 219 56 McNemar exact p=6e-24
+contrib - hirescam diff -0.006 (-0.022 to 0.010) discordant 30 36 McNemar exact p=0.54
+contrib - attention diff 0.044 (0.018 to 0.068) discordant 94 51 McNemar exact p=0.00045
+                n    hit    box
+label                          
+Atelectasis   180  0.656  0.039
+Cardiomegaly  146  1.000  0.192
+Effusion      153  0.588  0.079
+Infiltration  123  0.626  0.108
+Mass           85  0.247  0.050
+Nodule         79  0.051  0.008
+Pneumonia     120  0.358  0.105
+Pneumothorax   98  0.776  0.061

@@ -1,0 +1,6 @@
+MedscanAI chest X-ray triage: research code
+Copyright 2026 Asterisk GmbH
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+This licence covers the code in this repository only. It does not cover any
+dataset or any trained model weights, which are not part of this repository.
