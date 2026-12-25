@@ -27,7 +27,7 @@ net = Net().eval().to(dev); r = net.load_state_dict(c['ema'], strict=False); pri
 for p in net.parameters(): p.requires_grad_(False)
 P = net.b.config.patch_size; g = S // P
 B = pd.read_csv(bbox_csv).iloc[:, :6]; B.columns = ['image', 'label', 'x', 'y', 'w', 'h']; B['label'] = B.label.replace({'Infiltrate': 'Infiltration'})
-B['f'] = [os.path.join(root, os.path.splitext(f)[0] + '.jpg') for f in B.image]; B = B[[os.path.exists(f) for f in B.f] & B.label.isin(LAB)].reset_index(drop=True)
+B['f'] = [os.path.join(root, os.path.splitext(f)[0] + '.jpg') for f in B.image]; B = B[np.array([os.path.exists(f) for f in B.f]) & B.label.isin(LAB).values].reset_index(drop=True)
 print('boxes usable', len(B), flush=True)
 if N and N < len(B): B = B.sample(N, random_state=0).reset_index(drop=True)
 def ig(x, k, steps, half, bs):
