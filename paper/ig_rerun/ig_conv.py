@@ -44,7 +44,7 @@ def ig(x, k, steps, half, bs):
         else: l = net(xi.float())[:, k].sum()
         acc += torch.autograd.grad(l, xi)[0].float().sum(0, keepdim=True)
     return x * acc / steps
-B = B.groupby('label', group_keys=False).apply(lambda d: d.sample(min(8, len(d)), random_state=0)).reset_index(drop=True); print('subset', len(B), flush=True)
+B = B.groupby('label').sample(8, random_state=0).reset_index(drop=True); print('subset', len(B), flush=True)
 rows = []
 for i, b in B.iterrows():
     im = cv2.resize(cv2.imread(b.f, cv2.IMREAD_GRAYSCALE), (S, S), interpolation=cv2.INTER_AREA)
