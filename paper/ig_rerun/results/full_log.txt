@@ -1,0 +1,59 @@
+nohup: ignoring input
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]Loading weights: 100%|██████████| 223/223 [00:00<00:00, 4773.87it/s]
+missing ['mean', 'std'] unexpected []
+boxes usable 984
+25 984 {'contrib': np.float64(0.48), 'ig16h': np.float64(0.36), 'ig32f': np.float64(0.36), 'ig32f_pos': np.float64(0.4), 'ig32f_net': np.float64(0.28)} complete32 0.514
+50 984 {'contrib': np.float64(0.62), 'ig16h': np.float64(0.44), 'ig32f': np.float64(0.52), 'ig32f_pos': np.float64(0.54), 'ig32f_net': np.float64(0.38)} complete32 0.609
+75 984 {'contrib': np.float64(0.627), 'ig16h': np.float64(0.467), 'ig32f': np.float64(0.52), 'ig32f_pos': np.float64(0.547), 'ig32f_net': np.float64(0.387)} complete32 0.530
+100 984 {'contrib': np.float64(0.62), 'ig16h': np.float64(0.48), 'ig32f': np.float64(0.53), 'ig32f_pos': np.float64(0.55), 'ig32f_net': np.float64(0.36)} complete32 0.561
+125 984 {'contrib': np.float64(0.64), 'ig16h': np.float64(0.512), 'ig32f': np.float64(0.52), 'ig32f_pos': np.float64(0.528), 'ig32f_net': np.float64(0.392)} complete32 0.609
+150 984 {'contrib': np.float64(0.647), 'ig16h': np.float64(0.513), 'ig32f': np.float64(0.52), 'ig32f_pos': np.float64(0.527), 'ig32f_net': np.float64(0.413)} complete32 0.516
+175 984 {'contrib': np.float64(0.674), 'ig16h': np.float64(0.509), 'ig32f': np.float64(0.531), 'ig32f_pos': np.float64(0.537), 'ig32f_net': np.float64(0.4)} complete32 0.551
+200 984 {'contrib': np.float64(0.715), 'ig16h': np.float64(0.51), 'ig32f': np.float64(0.53), 'ig32f_pos': np.float64(0.545), 'ig32f_net': np.float64(0.4)} complete32 0.609
+225 984 {'contrib': np.float64(0.747), 'ig16h': np.float64(0.502), 'ig32f': np.float64(0.538), 'ig32f_pos': np.float64(0.556), 'ig32f_net': np.float64(0.391)} complete32 0.675
+250 984 {'contrib': np.float64(0.772), 'ig16h': np.float64(0.512), 'ig32f': np.float64(0.568), 'ig32f_pos': np.float64(0.576), 'ig32f_net': np.float64(0.384)} complete32 0.749
+275 984 {'contrib': np.float64(0.793), 'ig16h': np.float64(0.527), 'ig32f': np.float64(0.567), 'ig32f_pos': np.float64(0.578), 'ig32f_net': np.float64(0.389)} complete32 0.805
+300 984 {'contrib': np.float64(0.81), 'ig16h': np.float64(0.53), 'ig32f': np.float64(0.573), 'ig32f_pos': np.float64(0.583), 'ig32f_net': np.float64(0.393)} complete32 0.854
+325 984 {'contrib': np.float64(0.8), 'ig16h': np.float64(0.532), 'ig32f': np.float64(0.575), 'ig32f_pos': np.float64(0.585), 'ig32f_net': np.float64(0.382)} complete32 0.855
+350 984 {'contrib': np.float64(0.786), 'ig16h': np.float64(0.54), 'ig32f': np.float64(0.589), 'ig32f_pos': np.float64(0.597), 'ig32f_net': np.float64(0.394)} complete32 0.844
+375 984 {'contrib': np.float64(0.773), 'ig16h': np.float64(0.541), 'ig32f': np.float64(0.587), 'ig32f_pos': np.float64(0.595), 'ig32f_net': np.float64(0.387)} complete32 0.787
+400 984 {'contrib': np.float64(0.758), 'ig16h': np.float64(0.535), 'ig32f': np.float64(0.585), 'ig32f_pos': np.float64(0.592), 'ig32f_net': np.float64(0.372)} complete32 0.758
+425 984 {'contrib': np.float64(0.748), 'ig16h': np.float64(0.536), 'ig32f': np.float64(0.584), 'ig32f_pos': np.float64(0.593), 'ig32f_net': np.float64(0.365)} complete32 0.758
+450 984 {'contrib': np.float64(0.742), 'ig16h': np.float64(0.54), 'ig32f': np.float64(0.587), 'ig32f_pos': np.float64(0.596), 'ig32f_net': np.float64(0.36)} complete32 0.756
+475 984 {'contrib': np.float64(0.731), 'ig16h': np.float64(0.537), 'ig32f': np.float64(0.585), 'ig32f_pos': np.float64(0.592), 'ig32f_net': np.float64(0.354)} complete32 0.755
+500 984 {'contrib': np.float64(0.73), 'ig16h': np.float64(0.542), 'ig32f': np.float64(0.588), 'ig32f_pos': np.float64(0.594), 'ig32f_net': np.float64(0.356)} complete32 0.741
+525 984 {'contrib': np.float64(0.726), 'ig16h': np.float64(0.543), 'ig32f': np.float64(0.587), 'ig32f_pos': np.float64(0.592), 'ig32f_net': np.float64(0.358)} complete32 0.755
+550 984 {'contrib': np.float64(0.727), 'ig16h': np.float64(0.544), 'ig32f': np.float64(0.585), 'ig32f_pos': np.float64(0.591), 'ig32f_net': np.float64(0.353)} complete32 0.755
+575 984 {'contrib': np.float64(0.717), 'ig16h': np.float64(0.541), 'ig32f': np.float64(0.583), 'ig32f_pos': np.float64(0.59), 'ig32f_net': np.float64(0.344)} complete32 0.754
+600 984 {'contrib': np.float64(0.7), 'ig16h': np.float64(0.543), 'ig32f': np.float64(0.583), 'ig32f_pos': np.float64(0.59), 'ig32f_net': np.float64(0.347)} complete32 0.741
+625 984 {'contrib': np.float64(0.688), 'ig16h': np.float64(0.538), 'ig32f': np.float64(0.581), 'ig32f_pos': np.float64(0.587), 'ig32f_net': np.float64(0.339)} complete32 0.717
+650 984 {'contrib': np.float64(0.671), 'ig16h': np.float64(0.543), 'ig32f': np.float64(0.58), 'ig32f_pos': np.float64(0.586), 'ig32f_net': np.float64(0.338)} complete32 0.683
+675 984 {'contrib': np.float64(0.649), 'ig16h': np.float64(0.541), 'ig32f': np.float64(0.576), 'ig32f_pos': np.float64(0.582), 'ig32f_net': np.float64(0.344)} complete32 0.666
+700 984 {'contrib': np.float64(0.626), 'ig16h': np.float64(0.537), 'ig32f': np.float64(0.571), 'ig32f_pos': np.float64(0.579), 'ig32f_net': np.float64(0.341)} complete32 0.662
+725 984 {'contrib': np.float64(0.607), 'ig16h': np.float64(0.539), 'ig32f': np.float64(0.572), 'ig32f_pos': np.float64(0.579), 'ig32f_net': np.float64(0.346)} complete32 0.646
+750 984 {'contrib': np.float64(0.591), 'ig16h': np.float64(0.541), 'ig32f': np.float64(0.572), 'ig32f_pos': np.float64(0.579), 'ig32f_net': np.float64(0.349)} complete32 0.641
+775 984 {'contrib': np.float64(0.583), 'ig16h': np.float64(0.541), 'ig32f': np.float64(0.575), 'ig32f_pos': np.float64(0.582), 'ig32f_net': np.float64(0.35)} complete32 0.648
+800 984 {'contrib': np.float64(0.58), 'ig16h': np.float64(0.548), 'ig32f': np.float64(0.581), 'ig32f_pos': np.float64(0.588), 'ig32f_net': np.float64(0.35)} complete32 0.654
+825 984 {'contrib': np.float64(0.57), 'ig16h': np.float64(0.545), 'ig32f': np.float64(0.578), 'ig32f_pos': np.float64(0.585), 'ig32f_net': np.float64(0.348)} complete32 0.667
+850 984 {'contrib': np.float64(0.56), 'ig16h': np.float64(0.542), 'ig32f': np.float64(0.572), 'ig32f_pos': np.float64(0.578), 'ig32f_net': np.float64(0.346)} complete32 0.693
+875 984 {'contrib': np.float64(0.56), 'ig16h': np.float64(0.538), 'ig32f': np.float64(0.566), 'ig32f_pos': np.float64(0.571), 'ig32f_net': np.float64(0.346)} complete32 0.701
+900 984 {'contrib': np.float64(0.566), 'ig16h': np.float64(0.532), 'ig32f': np.float64(0.56), 'ig32f_pos': np.float64(0.566), 'ig32f_net': np.float64(0.338)} complete32 0.667
+925 984 {'contrib': np.float64(0.572), 'ig16h': np.float64(0.535), 'ig32f': np.float64(0.562), 'ig32f_pos': np.float64(0.568), 'ig32f_net': np.float64(0.338)} complete32 0.654
+950 984 {'contrib': np.float64(0.579), 'ig16h': np.float64(0.537), 'ig32f': np.float64(0.562), 'ig32f_pos': np.float64(0.568), 'ig32f_net': np.float64(0.336)} complete32 0.641
+975 984 {'contrib': np.float64(0.583), 'ig16h': np.float64(0.536), 'ig32f': np.float64(0.563), 'ig32f_pos': np.float64(0.57), 'ig32f_net': np.float64(0.333)} complete32 0.629
+contrib hit 0.584 energy 0.422 iou 0.196
+ig16h hit 0.538 energy 0.258 iou 0.285
+ig32f hit 0.564 energy 0.260 iou 0.289
+ig32f_pos hit 0.571 energy 0.261 iou 0.289
+ig32f_net hit 0.333 energy 0.275 iou 0.167
+              contrib_hit  ig16h_hit  ig32f_hit  ig32f_pos_hit  ig32f_net_hit
+label                                                                        
+Atelectasis         0.656      0.517      0.533          0.539          0.400
+Cardiomegaly        1.000      0.548      0.644          0.658          0.377
+Effusion            0.588      0.562      0.601          0.608          0.275
+Infiltration        0.626      0.545      0.561          0.561          0.301
+Mass                0.247      0.553      0.553          0.553          0.341
+Nodule              0.051      0.519      0.506          0.519          0.392
+Pneumonia           0.358      0.533      0.542          0.542          0.333
+Pneumothorax        0.776      0.520      0.531          0.551          0.224
+DONE
