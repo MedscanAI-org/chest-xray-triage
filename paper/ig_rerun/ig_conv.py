@@ -11,7 +11,8 @@ import sys, os, json, numpy as np, pandas as pd, cv2, torch, torch.nn as nn, tor
 from transformers import AutoModel
 from huggingface_hub import hf_hub_download
 ck, bbox_csv, root, out, N = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], int(sys.argv[5])
-os.makedirs(out, exist_ok=True); dev = 'cuda'; torch.manual_seed(0)
+os.makedirs(out, exist_ok=True); torch.manual_seed(0)
+dev = os.environ.get('DEV') or ('cuda' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu'); BS = int(os.environ.get('BS', 8)); STEPS = [int(v) for v in os.environ.get('STEPS', '64,256').split(',')]; ONLY = os.environ.get('ONLY'); print('device', dev, 'batch', BS, 'only', ONLY, flush=True)
 c = torch.load(ck, map_location='cpu', weights_only=False); LAB = list(c['labels']); name = c['args']['model'][3:]; S = int(c['args']['size'])
 pc = json.load(open(hf_hub_download(name, 'preprocessor_config.json')))
 class QHead(nn.Module):
@@ -44,7 +45,8 @@ def ig(x, k, steps, half, bs):
         else: l = net(xi.float())[:, k].sum()
         acc += torch.autograd.grad(l, xi)[0].float().sum(0, keepdim=True)
     return x * acc / steps
-B = B.groupby('label').sample(8, random_state=0).reset_index(drop=True); print('subset', len(B), flush=True)
+B = B.groupby('label').sample(8, random_state=0).reset_index(drop=True)
+if ONLY: B = B[B.label == ONLY].reset_index(drop=True); print('subset', len(B), flush=True)
 rows = []
 for i, b in B.iterrows():
     im = cv2.resize(cv2.imread(b.f, cv2.IMREAD_GRAYSCALE), (S, S), interpolation=cv2.INTER_AREA)
@@ -53,14 +55,16 @@ for i, b in B.iterrows():
     sc = g / 1024.0; x0, y0 = int(np.floor(b.x * sc)), int(np.floor(b.y * sc)); x1, y1 = min(g, int(np.ceil((b.x + b.w) * sc))), min(g, int(np.ceil((b.y + b.h) * sc)))
     box = torch.zeros(g, g, dtype=torch.bool, device=dev); box[y0:max(y1, y0 + 1), x0:max(x1, x0 + 1)] = True; box = box.flatten()
     row = dict(image=b.image, label=b.label, f1=f1, f0=f0); prev = None
-    for st in (64, 256):
-        a = ig(x, k, st, False, 8); m = F.avg_pool2d(a.abs().sum(1, keepdim=True), P).flatten(); am = int(m.argmax())
+    for st in STEPS:
+        a = ig(x, k, st, False, BS); m = F.avg_pool2d(a.abs().sum(1, keepdim=True), P).flatten(); am = int(m.argmax())
         row.update({f'sum{st}': float(a.sum()), f'hit{st}': float(box[am]), f'am{st}': am, f'energy{st}': float(m[box].sum() / (m.sum() + 1e-8))})
-        if prev is not None: row['corr'] = float(torch.corrcoef(torch.stack([prev, m]))[0, 1])
+        if prev is not None: row['corr'] = float(np.corrcoef(prev.cpu().numpy(), m.cpu().numpy())[0, 1])
         prev = m
     rows.append(row)
+    print('box', i + 1, len(B), b.label, 'complete%d %.4f' % (STEPS[-1], abs(row['sum%d' % STEPS[-1]] - (f1 - f0)) / (abs(f1 - f0) + 1e-6)), flush=True); pd.DataFrame(rows).to_csv(os.path.join(out, 'conv.csv'), index=False)
     if (i + 1) % 8 == 0:
         R = pd.DataFrame(rows); d = (R.f1 - R.f0).abs() + 1e-6
-        print(i + 1, len(B), 'hit64 %.3f hit256 %.3f same-max %.3f map-corr %.3f complete64 %.3f complete256 %.3f' % (R.hit64.mean(), R.hit256.mean(), (R.am64 == R.am256).mean(), R['corr'].mean(), np.median((R.sum64 - (R.f1 - R.f0)).abs() / d), np.median((R.sum256 - (R.f1 - R.f0)).abs() / d)), flush=True)
+        lo, hi = STEPS[0], STEPS[-1]
+        print(i + 1, len(B), 'hit%d %.3f hit%d %.3f same-max %.3f map-corr %.3f complete%d %.3f complete%d %.3f' % (lo, R['hit%d' % lo].mean(), hi, R['hit%d' % hi].mean(), (R['am%d' % lo] == R['am%d' % hi]).mean(), R['corr'].mean(), lo, np.median((R['sum%d' % lo] - (R.f1 - R.f0)).abs() / d), hi, np.median((R['sum%d' % hi] - (R.f1 - R.f0)).abs() / d)), flush=True)
         R.to_csv(os.path.join(out, 'conv.csv'), index=False)
 print('DONE', flush=True)
